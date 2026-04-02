@@ -1,0 +1,225 @@
+:root {
+    --font-primary: 'Inter', system-ui, sans-serif;
+    --font-heading: 'Playfair Display', serif;
+    /* Default variables that will be overridden by page themes */
+    --bg-color: #ffffff;
+    --text-color: #111111;
+    --accent-color: #000000;
+}
+
+/* Page Themes */
+body.theme-primary-home {
+    /* Deep Green + Warm Beige */
+    --bg-color: #F5F5DC;
+    --text-color: #0F1713;
+    --accent-color: #1B4D3E;
+    --bg-secondary: #EBEBD3;
+}
+body.theme-local {
+    /* Dark Brown + Gold Accent */
+    --bg-color: #1E120D;
+    --text-color: #F8F5F2;
+    --accent-color: #D4AF37;
+    --bg-secondary: #2C1A14;
+}
+body.theme-features {
+    /* Charcoal + Soft Gray */
+    --bg-color: #F0F2F5;
+    --text-color: #2F3337;
+    --accent-color: #36454F;
+    --bg-secondary: #E4E6E9;
+}
+body.theme-pricing {
+    /* Sand + Bronze */
+    --bg-color: #C2B280;
+    --text-color: #1A1A1A;
+    --accent-color: #CD7F32;
+    --bg-secondary: #B5A572;
+}
+body.theme-faq {
+    /* Cream + Soft Terracotta */
+    --bg-color: #FFFDD0;
+    --text-color: #2A2A2A;
+    --accent-color: #E2725B;
+    --bg-secondary: #F5EFC2;
+}
+body.theme-contact {
+    /* White + Forest Green */
+    --bg-color: #FFFFFF;
+    --text-color: #111111;
+    --accent-color: #228B22;
+    --bg-secondary: #F0F7F0;
+}
+
+body {
+    font-family: var(--font-primary);
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-heading);
+    margin-top: 0;
+    color: var(--accent-color);
+}
+
+a {
+    color: var(--accent-color);
+    text-decoration: none;
+}
+a:hover {
+    text-decoration: underline;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+header {
+    background-color: var(--accent-color);
+    color: var(--bg-color);
+    padding: 20px 0;
+}
+header a {
+    color: var(--bg-color);
+}
+header nav ul {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    gap: 20px;
+    margin: 0;
+}
+
+.hero {
+    text-align: center;
+    padding: 80px 20px;
+    background-color: var(--bg-secondary);
+}
+
+.btn {
+    display: inline-block;
+    padding: 12px 24px;
+    background-color: var(--accent-color);
+    color: var(--bg-color);
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+    text-transform: uppercase;
+    text-decoration: none;
+}
+.btn:hover {
+    opacity: 0.9;
+    text-decoration: none;
+}
+
+section {
+    padding: 60px 0;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+}
+
+.card {
+    background-color: var(--bg-color);
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    border: 1px solid rgba(0,0,0,0.05);
+}
+
+.pricing-table {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+}
+.pricing-tier {
+    background: var(--bg-secondary);
+    padding: 40px;
+    border-radius: 8px;
+    text-align: center;
+    width: 300px;
+}
+
+.faq-accordion {
+    max-width: 800px;
+    margin: 0 auto;
+}
+.faq-item {
+    border-bottom: 1px solid var(--accent-color);
+    padding: 15px 0;
+}
+.faq-question {
+    font-weight: bold;
+    cursor: pointer;
+    margin: 0;
+}
+.faq-answer {
+    margin-top: 10px;
+    display: none;
+}
+.faq-item:hover .faq-answer {
+    display: block;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    max-width: 600px;
+    margin: 0 auto;
+}
+input, textarea {
+    padding: 12px;
+    border: 1px solid var(--accent-color);
+    border-radius: 4px;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+}
+input:focus, textarea:focus {
+    outline: none;
+    box-shadow: 0 0 0 2px var(--accent-color);
+}
+
+.author-bio {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 20px;
+    background-color: var(--bg-secondary);
+    border-radius: 8px;
+    margin-top: 40px;
+}
+.author-avatar {
+    width: 64px;
+    height: 64px;
+    border-radius: 50%;
+    background-color: var(--accent-color);
+}
+
+footer {
+    background-color: var(--accent-color);
+    color: var(--bg-color);
+    text-align: center;
+    padding: 40px 0;
+    margin-top: 60px;
+}
+footer a {
+    color: var(--bg-color);
+}
+
+/* Utilities */
+.text-center { text-align: center; }
+.mb-2 { margin-bottom: 0.5rem; }
+.mb-4 { margin-bottom: 1rem; }
+.mt-4 { margin-top: 1rem; }
